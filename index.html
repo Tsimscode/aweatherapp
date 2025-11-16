@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌤️ Weather App</h1>
+    <h2 id="datetime"></h2>
+    <input type="text" id="cityInput" placeholder="Πληκτρολόγησε πόλη...">
+    <button id="searchBtn">Αναζήτηση</button>
+    <button id="locationBtn">📍 Εντοπισμός τοποθεσίας</button>
+    <div id="weatherResult" class="hidden">
+      <h2 id="cityName"></h2>
+      <p id="temp"></p>
+      <p id="description"></p>
+      <img id="icon" alt="Weather icon">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
